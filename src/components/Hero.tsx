@@ -10,8 +10,8 @@ const Hero = () => {
             Merhaba, ben Hızır Kocaman
           </h2>
           <div className="flex gap-4 items-center mt-4">
-            <h3 className="text-xl text-gray-800 mt-1">Frontend Developer</h3>
-            <span className="py-1 px-2 bg-indigo-200 font-light text-xs rounded">
+            <h3 className="text-xl text-gray-800">Frontend Developer</h3>
+            <span className="py-1 px-2 bg-indigo-500 text-white font-light text-xs rounded">
               Kutucukçu
             </span>
           </div>

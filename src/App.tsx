@@ -1,18 +1,18 @@
-import Footer from "./components/Footer";
-import Hero from "./components/Hero";
-import Navbar from "./components/Navbar";
-import Skills from "./components/Skills";
+import { Route, Routes } from "react-router-dom";
+import Layout from "./components/Layout";
+import Home from "./pages/Home";
+import Projects from "./pages/Projects";
+import NotFound from "./pages/NotFound";
 
 const App = () => {
   return (
-    <div className="flex flex-col items-center bg-slate-50 min-h-screen">
-      <div className="flex flex-col max-w-3xl gap-12 sm:gap-24 p-4">
-        <Navbar />
-        <Hero />
-        <Skills />
-        <Footer />
-      </div>
-    </div>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   );
 };
 
